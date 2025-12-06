@@ -1,0 +1,24 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange', 'purple']
+shapes = ['circle', 'square', 'triangle', 'rectangle']
+
+for i in range(5):
+    color = random.choice(colors)
+    shape = random.choice(shapes)
+    print(f'The {shape} is {color}')
+
+number = random.randint(1, 100)
+if number % 2 == 0:
+    print(f'{number} is an even number')
+else:
+    print(f'{number} is an odd number')
+
+names = ['Alice', 'Bob', 'Charlie', 'David', 'Eve']
+random.shuffle(names)
+print('The shuffled list of names is:', names)
+
+result = random.uniform(1.0, 10.0)
+print('The result of a random uniform number between 1.0 and 10.0 is:', result)
+```
